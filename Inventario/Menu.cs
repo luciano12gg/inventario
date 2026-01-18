@@ -77,7 +77,9 @@ public class LlamarMenu
         Producto? p = _gestor.ObtenerProductoId(id);
         if (p == null)
         {
+            Console.ForegroundColor = ConsoleColor.Red;
             Console.WriteLine("no existe");
+            Console.ResetColor();
             return;
         }
 
