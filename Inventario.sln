@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Inventario", "Inventario\Inventario.csproj", "{B678C069-BAC6-467D-9BA2-160ED87544FE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Inventario.Tests", "Inventario.Tests\Inventario.Tests.csproj", "{E5766948-EDC1-4DEA-BD0C-22F301C41C68}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B678C069-BAC6-467D-9BA2-160ED87544FE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B678C069-BAC6-467D-9BA2-160ED87544FE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B678C069-BAC6-467D-9BA2-160ED87544FE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B678C069-BAC6-467D-9BA2-160ED87544FE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E5766948-EDC1-4DEA-BD0C-22F301C41C68}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E5766948-EDC1-4DEA-BD0C-22F301C41C68}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E5766948-EDC1-4DEA-BD0C-22F301C41C68}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E5766948-EDC1-4DEA-BD0C-22F301C41C68}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
